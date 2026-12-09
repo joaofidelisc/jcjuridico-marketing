@@ -1,3 +1,13 @@
+import E_amigo_secreto from './data/amigo-secreto.json';
+import E_bpc_renda from './data/bpc-renda.json';
+import E_cliente_domingo from './data/cliente-domingo.json';
 import E_excel_23h from './data/excel-23h.json';
+import E_fundadores from './data/fundadores.json';
+import E_honorarios_erros from './data/honorarios-erros.json';
+import E_metas_2027 from './data/metas-2027.json';
+import E_organizar_recesso from './data/organizar-recesso.json';
+import E_post_it from './data/post-it.json';
 import E_recesso_forense from './data/recesso-forense.json';
-export const ESQUETES = {'excel-23h': E_excel_23h, 'recesso-forense': E_recesso_forense} as const;
+import E_reforma_honorarios from './data/reforma-honorarios.json';
+import E_ultima_chamada from './data/ultima-chamada.json';
+export const ESQUETES = {'amigo-secreto': E_amigo_secreto, 'bpc-renda': E_bpc_renda, 'cliente-domingo': E_cliente_domingo, 'excel-23h': E_excel_23h, 'fundadores': E_fundadores, 'honorarios-erros': E_honorarios_erros, 'metas-2027': E_metas_2027, 'organizar-recesso': E_organizar_recesso, 'post-it': E_post_it, 'recesso-forense': E_recesso_forense, 'reforma-honorarios': E_reforma_honorarios, 'ultima-chamada': E_ultima_chamada} as const;

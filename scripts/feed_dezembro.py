@@ -17,7 +17,7 @@ TMP = os.path.join(os.environ.get('TMPDIR', '/tmp'), 'feed_dez')
 TELA = lambda n: os.path.join(RAIZ, 'video', 'projeto', 'public', 'telas', n)
 os.makedirs(O, exist_ok=True)
 os.makedirs(TMP, exist_ok=True)
-FUND = ('Cupom FUNDADOR: 40% de desconto enquanto a assinatura estiver ativa, para os 20 primeiros escritórios que assinarem até 31/12. '
+FUND = ('Cupom FUNDADOR: 40% de desconto enquanto a assinatura estiver ativa, para quem assinar até 31/12. '
         'Os 30 dias de teste grátis continuam valendo.')
 
 
@@ -53,18 +53,18 @@ post('2026-12-12-recesso-checklist', '2026-12-12T10:00:00-03:00', ['recesso_chec
      "Salve e compartilhe com a equipe.\n\n#advocacia #advogado #recessoforense #prazos #cpc #gestaojuridica")
 
 # 15/12 (ter) 18h · carrossel fundadores
-P.hero_number(dict(number='40%', unit='TURMA DE FUNDADORES', title='Só **20 vagas** até 31 de dezembro',
+P.hero_number(dict(number='40%', unit='CUPOM FUNDADOR', title='Condição especial **até 31 de dezembro**',
                    sub='Desconto **enquanto a assinatura estiver ativa.** Deslize e veja como funciona.', dark=True, swipe=True), png('fund_01'))
 P.pricing(dict(title='Preço de **fundador**', sub='Com o cupom **FUNDADOR**, por mês. Também vale no plano anual.',
                plans=[('Básico', 'R$ 71,40', 'de R$ 119 · 2 usuários', False), ('Profissional', 'R$ 107,40', 'de R$ 179 · 5 usuários e IA', True),
                       ('Avançado', 'R$ 173,40', 'de R$ 289 · 10 usuários', False)], periodo='/mês · plano mensal', cta='CUPOM FUNDADOR · ATÉ 31/12'), png('fund_02'))
-P.checklist(dict(kicker='Como garantir', title='Três passos para **entrar na turma**', sub='Os **30 dias grátis** continuam valendo.',
+P.checklist(dict(kicker='Como garantir', title='Três passos para **garantir o desconto**', sub='Os **30 dias grátis** continuam valendo.',
                  items=[('users', 'Crie sua conta', 'Pelo link na bio'), ('calc', 'Teste o sistema', 'Cálculos, agenda, clientes e IA'),
                         ('check', 'Assine com o cupom', 'FUNDADOR, até 31/12')], bg='white'), png('fund_03'))
-P.statement(dict(bg='dark', title='Cupom **FUNDADOR**', sub='40% de desconto enquanto a assinatura estiver ativa. **Até 31/12 ou até acabarem as 20 vagas.**',
+P.statement(dict(bg='dark', title='Cupom **FUNDADOR**', sub='40% de desconto enquanto a assinatura estiver ativa. **Para assinaturas feitas até 31/12.**',
                  icon='check', icon_r=105, cta='CRIE SUA CONTA · LINK NA BIO'), png('fund_04'))
 post('2026-12-15-fundadores', '2026-12-15T18:00:00-03:00', ['fund_01', 'fund_02', 'fund_03', 'fund_04'],
-     "Turma de fundadores do JC Jurídico: 20 vagas, até 31 de dezembro.\n\n" + FUND + "\n\n"
+     "Condição especial de fim de ano do JC Jurídico, até 31 de dezembro.\n\n" + FUND + "\n\n"
      "Com o cupom, por mês:\n• Básico: de R$ 119 por R$ 71,40\n• Profissional: de R$ 179 por R$ 107,40\n• Avançado: de R$ 289 por R$ 173,40\n\n"
      "Cálculos, agenda, clientes, financeiro, modelos e a AdvogAI em um só sistema.\n\n"
      "Crie sua conta pelo link na bio, teste e assine com o cupom FUNDADOR.\n\n#advocacia #advogado #legaltech #gestaojuridica #escritoriodeadvocacia",
@@ -92,10 +92,10 @@ post('2026-12-19-recesso-comeca', '2026-12-19T10:00:00-03:00', ['recesso_20'],
 
 # 22/12 (ter) 18h · preço de fundador (lembrete)
 P.statement(dict(bg='pearl', kicker='Faltam 9 dias', title='Ainda dá tempo de ser **fundador**',
-                 sub='Cupom **FUNDADOR**: 40% de desconto enquanto a assinatura estiver ativa. Só para os **20 primeiros.**',
+                 sub='Cupom **FUNDADOR**: 40% de desconto enquanto a assinatura estiver ativa. Válido até **31 de dezembro.**',
                  icon='calendar', icon_r=110, cta='CRIE SUA CONTA · LINK NA BIO'), png('fund_lembrete'))
 post('2026-12-22-fundadores-lembrete', '2026-12-22T18:00:00-03:00', ['fund_lembrete'],
-     "Faltam 9 dias para o fim da turma de fundadores.\n\n" + FUND + "\n\n"
+     "Faltam 9 dias para o fim do cupom FUNDADOR.\n\n" + FUND + "\n\n"
      "Use o recesso para testar com calma: cálculos, agenda, clientes, financeiro, modelos e a AdvogAI.\n\n"
      "Link na bio.\n\n#advocacia #advogado #legaltech #gestaojuridica #escritoriodeadvocacia")
 

@@ -4,15 +4,15 @@
   [
    "gancho",
    "C",
-   "Ana! A oferta de fundador acaba depois de amanhã!",
-   "Ana! A oferta de fundador **acaba depois de amanhã!**",
+   "Ana! O cupom FUNDADOR acaba depois de amanhã!",
+   "Ana! O cupom **FUNDADOR** acaba **depois de amanhã!**",
    0
   ],
   [
    "gancho",
    "A",
-   "Acaba no dia trinta e um, ou antes, se as vinte vagas terminarem.",
-   "Acaba no dia **31**, ou **antes**, se as 20 vagas terminarem.",
+   "Vale para quem assinar até o dia trinta e um. Depois, o preço volta ao normal.",
+   "Vale para quem assinar até o dia **31.** Depois, o preço **volta ao normal.**",
    0.3
   ],
   [
@@ -68,7 +68,7 @@
    },
    "neon": {
     "txt": "ÚLTIMA CHAMADA",
-    "sub": "TURMA DE FUNDADORES",
+    "sub": "CUPOM FUNDADOR",
     "ate": [
      1,
      0

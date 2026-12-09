@@ -1,4 +1,4 @@
-"""Narração do vídeo de lançamento "Turma de Fundadores" (narrador único) e linha do tempo das cenas.
+"""Narração do vídeo de lançamento "Cupom FUNDADOR" (condição de fim de ano) (narrador único) e linha do tempo das cenas.
 
 Reaproveita a síntese por trechos de gerar_esquete.py (pausas reais nas vírgulas). Saída: public/voz/fundadores/<n>.mp3 e
 src/fundadores/falas.json. A chave do Google TTS fica em ~/.config/jcjuridico-video/google-tts.key e nunca é impressa.
@@ -16,13 +16,13 @@ FPS = G.FPS
 
 # (cena, texto falado, legenda, pausa antes em segundos)
 FALAS = [
-    ('turma', 'Para os primeiros vinte escritórios, o JC Jurídico abriu a turma de fundadores.', 'Para os primeiros 20 escritórios, o JC Jurídico abriu a turma de fundadores.', 0.0),
+    ('turma', 'Condição especial de fim de ano para advogados: o cupom FUNDADOR.', 'Condição especial de fim de ano para advogados: o cupom FUNDADOR.', 0.0),
     ('desconto', 'Quarenta por cento de desconto, enquanto a sua assinatura estiver ativa.', '40% de desconto, enquanto a sua assinatura estiver ativa.', 0.35),
     ('calculos', 'São dezoito cálculos jurídicos, em seis áreas, com relatório em PDF e a marca do seu escritório.', 'São 18 cálculos jurídicos, em 6 áreas, com relatório em PDF e a marca do seu escritório.', 0.35),
     ('gestao', 'Agenda de prazos e audiências, gestão de clientes e o financeiro do escritório, num só lugar.', 'Agenda de prazos e audiências, gestão de clientes e o financeiro do escritório, num só lugar.', 0.3),
     ('ia', 'E a AdvogAI, a assistente que explica os cálculos e tira dúvidas dentro do sistema.', 'E a AdvogAI, a assistente que explica os cálculos e tira dúvidas dentro do sistema.', 0.3),
     ('passos', 'Teste grátis por trinta dias. Depois, assine com o cupom FUNDADOR.', 'Teste grátis por 30 dias. Depois, assine com o cupom FUNDADOR.', 0.35),
-    ('cta', 'Vagas limitadas, até trinta e um de dezembro. O link está na bio.', 'Vagas limitadas, até 31 de dezembro. O link está na bio.', 0.35),
+    ('cta', 'Válido para assinaturas feitas até trinta e um de dezembro. O link está na bio.', 'Válido para assinaturas feitas até 31 de dezembro. O link está na bio.', 0.35),
 ]
 
 out = ROOT / 'public/voz/fundadores'

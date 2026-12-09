@@ -4,7 +4,7 @@ import {Audio} from '@remotion/media';
 import falas from './falas.json';
 import {C, FONT} from '../theme';
 
-// Vídeo de lançamento "Turma de Fundadores": tipografia animada, telas reais do sistema, narrador e trilha corporativa.
+// Vídeo de lançamento do cupom FUNDADOR (condição de fim de ano): tipografia animada, telas reais do sistema, narrador e trilha corporativa.
 // Linha do tempo gerada por voz/gerar_fundadores.py (falas.json). Música: AtlasAudio, "Inspiring Business" (Pixabay, livre).
 
 type Clip = {n: number; at: number; frames: number; src: string; cena: string; texto: string};
@@ -92,18 +92,17 @@ const Titulo: React.FC<{l1: string; l2: string; at?: number; top?: number; size?
 // ─── Cenas ───
 const Turma: React.FC = () => {
   const f = useCurrentFrame();
+  const k = sp(f, 34, 13, 150);
   return (
     <>
-      <Titulo l1="TURMA DE" l2="FUNDADORES" top={420} size={128} at={6} />
-      <div style={{position: 'absolute', top: 760, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
-        <div style={{display: 'grid', gridTemplateColumns: 'repeat(5, 92px)', gap: 22}}>
-          {Array.from({length: 20}).map((_, i) => {
-            const k = sp(f, 30 + i * 3, 12, 200);
-            return <div key={i} style={{width: 92, height: 92, borderRadius: 22, border: `3px solid ${C.ice}`, background: i < 3 ? C.bordoLight : 'rgba(150,190,250,0.10)', transform: `scale(${k})`, opacity: cl(k * 2)}} />;
-          })}
+      <Titulo l1="CONDIÇÃO ESPECIAL" l2="FIM DE ANO" top={400} size={128} at={6} />
+      <div style={{position: 'absolute', top: 760, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: cl(k * 1.5), transform: `scale(${0.85 + 0.15 * k})`}}>
+        <div style={{width: 360, borderRadius: 34, overflow: 'hidden', background: '#fff', boxShadow: '0 40px 100px rgba(0,0,0,0.5)', textAlign: 'center', fontFamily: FONT}}>
+          <div style={{background: C.bordoLight, color: '#fff', fontWeight: 800, fontSize: 34, letterSpacing: 6, padding: '18px 0'}}>DEZEMBRO</div>
+          <div style={{color: C.navy, fontWeight: 900, fontSize: 190, lineHeight: 1.1, padding: '10px 0 24px'}}>31</div>
         </div>
       </div>
-      <div style={{position: 'absolute', top: 1310, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 40, letterSpacing: 6, color: C.ice, opacity: sp(f, 90)}}>SÓ 20 VAGAS</div>
+      <div style={{position: 'absolute', top: 1250, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 40, letterSpacing: 6, color: C.ice, opacity: sp(f, 70)}}>CUPOM FUNDADOR</div>
     </>
   );
 };
@@ -235,7 +234,7 @@ const Cta: React.FC = () => {
       </div>
       <div style={{position: 'absolute', top: 760, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, opacity: sp(f, 30)}}>
         <div style={{fontWeight: 800, fontSize: 52, color: '#fff'}}>Até 31 de dezembro</div>
-        <div style={{fontWeight: 600, fontSize: 38, color: C.soft, marginTop: 10}}>ou até acabarem as 20 vagas</div>
+        <div style={{fontWeight: 600, fontSize: 38, color: C.soft, marginTop: 10}}>para assinaturas feitas no período</div>
       </div>
       <div style={{position: 'absolute', top: 1040, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: sp(f, 50), transform: `scale(${pulse})`}}>
         <div style={{background: C.bordoLight, color: '#fff', borderRadius: 60, padding: '28px 70px', fontFamily: FONT, fontWeight: 900, fontSize: 46, boxShadow: '0 20px 50px rgba(186,40,66,0.5)'}}>LINK NA BIO</div>

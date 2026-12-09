@@ -1,0 +1,37 @@
+{
+  "capa": "recesso_forense.mp4",
+  "falas": [
+    ["gancho", "C", "Vinte de dezembro! Vou desligar o celular e só volto em fevereiro!", "**20 de dezembro!** Vou desligar o celular e só volto **em fevereiro!**", 0],
+    ["gancho", "A", "Calma, Carlos. O recesso suspende os prazos, mas não é bem férias.", "Calma, Carlos. O recesso **suspende os prazos**, mas não é bem **férias.**", 0.3],
+    ["regra", "A", "De vinte de dezembro a vinte de janeiro, o curso dos prazos processuais fica suspenso. E não tem audiência nem sessão de julgamento.", "De **20/12 a 20/01**, o curso dos **prazos processuais** fica suspenso. E não tem **audiência** nem **sessão de julgamento.**", 0.3],
+    ["regra", "C", "Então eu posso viajar tranquilo!", "Então eu posso **viajar tranquilo!**", 0.3],
+    ["areas", "A", "A suspensão vale no cível, na Justiça do Trabalho e, desde dois mil e vinte e dois, também no processo penal.", "Vale no **cível**, na **Justiça do Trabalho** e, desde 2022, também no **processo penal.**", 0.3],
+    ["excecao", "A", "Mas atenção: no penal, processo com réu preso não para. E pedido urgente pode ser feito a qualquer momento.", "Mas atenção: no penal, processo com **réu preso não para.** E **pedido urgente** pode ser feito a qualquer momento.", 0.3],
+    ["excecao", "C", "Lá se vai a minha praia.", "Lá se vai a **minha praia.**", 0.3],
+    ["contagem", "A", "E na contagem: o prazo que já estava correndo volta a contar pelo que faltava, a partir de vinte e um de janeiro.", "E na contagem: o prazo volta a correr **pelo que faltava**, a partir de **21 de janeiro.**", 0.3],
+    ["fecho", "A", "Salva esse vídeo e manda pro colega que já está de mala pronta.", "**Salva** esse vídeo e manda pro colega que já está de **mala pronta.**", 0.3],
+    ["fecho", "C", "E eu vou usar o recesso pra organizar a agenda e os prazos no JC Jurídico.", "E eu vou usar o recesso pra **organizar a agenda e os prazos** no JC Jurídico.", 0.35]
+  ],
+  "cenas": {
+    "gancho": {"pose": {"C": "angry"}, "face": {"C": "smile", "A": "smirk"}, "fala_pose": {"C": "angry"},
+      "neon": {"txt": "RECESSO FORENSE", "sub": "20/12 A 20/01", "ate": [1, 0]}},
+    "regra": {"face": {"C": "smile"}, "fala_pose": {"C": "angry"},
+      "tiles": [{"at": [2, 0], "titulo": "PRAZOS SUSPENSOS", "sub": "de 20/12 a 20/01", "icon": "calendar"},
+                {"at": [2, 12], "titulo": "SEM AUDIÊNCIAS", "sub": "nem sessões de julgamento", "icon": "gavel"}],
+      "base": {"at": [2, 3], "texto": "CPC, art. 220", "sub": "Suspensão dos prazos de 20 de dezembro a 20 de janeiro"}},
+    "areas": {"face": {"C": "neutral"},
+      "tiles": [{"at": [4, 2], "titulo": "CÍVEL", "sub": "CPC, art. 220", "icon": "check"},
+                {"at": [4, 4], "titulo": "TRABALHISTA", "sub": "CLT, art. 775-A", "icon": "check"},
+                {"at": [4, 11], "titulo": "PENAL", "sub": "CPP, art. 798-A (Lei 14.365/2022)", "icon": "check"}],
+      "base": {"at": [4, 4], "texto": "CLT, art. 775-A · CPP, art. 798-A", "sub": "Suspensão também na Justiça do Trabalho e no processo penal"}},
+    "excecao": {"face": {"C": "worry"}, "pose": {"C": "worry"}, "sweat": "C",
+      "tiles": [{"at": [5, 3], "titulo": "RÉU PRESO", "sub": "o prazo não fica suspenso", "icon": "alert"},
+                {"at": [5, 9], "titulo": "URGÊNCIAS", "sub": "podem ser pedidas no recesso", "icon": "alert"}],
+      "sfx": [[6, 0, "gulp", 0.5]]},
+    "contagem": {"face": {"C": "neutral"},
+      "tiles": [{"at": [7, 4], "titulo": "VOLTA EM 21/01", "sub": "pelo tempo que faltava", "icon": "clock"}],
+      "base": {"at": [7, 4], "texto": "CPC, art. 221", "sub": "O prazo suspenso é restituído pelo tempo que faltava"}},
+    "fecho": {"face": {"C": "smile"}, "salve": [8, 0], "fala_pose": {"C": "point"},
+      "tela": {"imgs": ["telas/agenda_s1.jpg", "telas/dashboard.jpg"], "de": [9, 4], "ate": [9, 9]}}
+  }
+}

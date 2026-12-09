@@ -1807,6 +1807,46 @@
         "v22/fechamento-ano_story.jpg"
       ],
       "ativo": true
+    },
+    {
+      "id": "2026-12-10-excel-23h",
+      "quando": "2026-12-10T10:00:00-03:00",
+      "tipo": "reels",
+      "midia": [
+        "v30/excel-23h.mp4"
+      ],
+      "legenda": "23h40, Excel aberto e uma rescisão para entregar. Quem nunca?\n\nAviso prévio proporcional, férias com 1/3, 13º, multa de 40% do FGTS: um detalhe errado e o cálculo inteiro muda.\n\nNo JC Jurídico, você informa o salário, o tipo de rescisão e as datas, e o relatório sai pronto, com cada verba detalhada e o PDF com a marca do seu escritório.\n\nSão 18 cálculos em 6 áreas do direito. Teste grátis por 30 dias pelo link na bio.\n\nMarque o colega que ainda faz rescisão no Excel.\n\nDados fictícios, usados apenas para demonstração.\n\n#advocacia #advogado #direitotrabalhista #calculotrabalhista #rescisao #calculosjuridicos #legaltech",
+      "capa_ms": 2200,
+      "ativo": true
+    },
+    {
+      "id": "2026-12-10-excel-23h-story",
+      "quando": "2026-12-10T10:05:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v30/excel-23h_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "2026-12-11-recesso-forense",
+      "quando": "2026-12-11T10:00:00-03:00",
+      "tipo": "reels",
+      "midia": [
+        "v30/recesso-forense.mp4"
+      ],
+      "legenda": "Recesso forense não é férias. Salve para não errar prazo.\n\n• De 20/12 a 20/01, o curso dos prazos processuais fica suspenso, e não há audiências nem sessões de julgamento (CPC, art. 220).\n• Vale também na Justiça do Trabalho (CLT, art. 775-A) e, desde a Lei 14.365/2022, no processo penal (CPP, art. 798-A).\n• No penal, seguem correndo os processos com réu preso, os da Lei Maria da Penha e as medidas urgentes determinadas pelo juiz.\n• O prazo suspenso volta a correr pelo tempo que faltava, a partir de 21/01 (CPC, art. 221).\n\nConfira também as portarias do seu tribunal sobre o expediente no período.\n\nEnvie para o colega que já está de mala pronta.\n\n#advocacia #advogado #recessoforense #prazos #cpc #processocivil #rotinajuridica",
+      "capa_ms": 2200,
+      "ativo": true
+    },
+    {
+      "id": "2026-12-11-recesso-forense-story",
+      "quando": "2026-12-11T10:05:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v30/recesso-forense_story.jpg"
+      ],
+      "ativo": true
     }
   ]
 }

@@ -1,0 +1,159 @@
+{
+ "capa": "planejamento_2027.mp4",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "Minha meta para dois mil e vinte e sete: ser organizado.",
+   "Minha meta para 2027: **ser organizado.**",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "Você disse isso em dois mil e vinte e seis.",
+   "Você disse isso **em 2026.**",
+   0.3
+  ],
+  [
+   "gancho",
+   "C",
+   "E em dois mil e vinte e cinco.",
+   "E **em 2025.**",
+   0.25
+  ],
+  [
+   "metas",
+   "A",
+   "Meta boa é meta que dá para medir. Quantos casos novos por mês? Quanto de honorário? Quantos prazos em janeiro?",
+   "Meta boa é **meta que dá para medir.** Quantos **casos novos**? Quanto de **honorário**? Quantos **prazos**?",
+   0.3
+  ],
+  [
+   "painel",
+   "A",
+   "No painel do JC Jurídico, você acompanha clientes, compromissos e o financeiro do escritório numa tela só.",
+   "No **painel** do JC Jurídico, você acompanha **clientes, compromissos e financeiro** numa tela só.",
+   0.3
+  ],
+  [
+   "painel",
+   "C",
+   "E se eu começar hoje?",
+   "E se eu **começar hoje?**",
+   0.3
+  ],
+  [
+   "painel",
+   "A",
+   "Ainda dá tempo do cupom FUNDADOR: quarenta por cento enquanto for assinante, só até trinta e um de dezembro.",
+   "Ainda dá tempo do **cupom FUNDADOR**: **40%** enquanto for assinante, só até **31/12.**",
+   0.3
+  ],
+  [
+   "fecho",
+   "C",
+   "Meta número um: assinar antes do dia trinta e um.",
+   "Meta número 1: **assinar antes do dia 31.**",
+   0.35
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "face": {
+    "C": "smile",
+    "A": "smirk"
+   },
+   "fala_pose": {
+    "C": "angry"
+   },
+   "neon": {
+    "txt": "METAS 2027",
+    "sub": "DO ESCRITÓRIO",
+    "ate": [
+     1,
+     0
+    ]
+   }
+  },
+  "metas": {
+   "face": {
+    "C": "neutral"
+   },
+   "tiles": [
+    {
+     "at": [
+      3,
+      9
+     ],
+     "titulo": "CASOS NOVOS",
+     "sub": "por mês",
+     "icon": "users"
+    },
+    {
+     "at": [
+      3,
+      13
+     ],
+     "titulo": "HONORÁRIOS",
+     "sub": "a receber e recebidos",
+     "icon": "money"
+    },
+    {
+     "at": [
+      3,
+      16
+     ],
+     "titulo": "PRAZOS",
+     "sub": "voltam a correr em 21/01",
+     "icon": "calendar"
+    }
+   ]
+  },
+  "painel": {
+   "face": {
+    "C": "smile"
+   },
+   "tela": {
+    "imgs": [
+     "telas/dashboard.jpg",
+     "telas/crm.jpg",
+     "telas/financeiro.jpg"
+    ],
+    "de": [
+     4,
+     1
+    ],
+    "ate": [
+     4,
+     12
+    ]
+   },
+   "badge": {
+    "at": [
+     6,
+     3
+    ],
+    "ok": true,
+    "label": "CUPOM FUNDADOR"
+   },
+   "sfx": [
+    [
+     6,
+     5,
+     "kaching",
+     0.5
+    ]
+   ]
+  },
+  "fecho": {
+   "face": {
+    "C": "smile"
+   },
+   "salve": [
+    7,
+    0
+   ]
+  }
+ }
+}

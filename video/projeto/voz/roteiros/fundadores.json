@@ -1,0 +1,193 @@
+{
+ "capa": "vagas_fundadores.mp4",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "Ana, o JC Jurídico está com uma oferta que parece erro de digitação.",
+   "Ana, o JC Jurídico está com uma oferta que parece **erro de digitação.**",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "Não é erro, Carlos. É a turma de fundadores.",
+   "Não é erro, Carlos. É a **turma de fundadores.**",
+   0.3
+  ],
+  [
+   "oferta",
+   "A",
+   "São só vinte vagas. Quem assinar com o cupom FUNDADOR tem quarenta por cento de desconto enquanto a assinatura estiver ativa.",
+   "São só **20 vagas.** Com o cupom **FUNDADOR**, você tem **40% de desconto** enquanto a assinatura estiver ativa.",
+   0.3
+  ],
+  [
+   "oferta",
+   "C",
+   "Para sempre?",
+   "**Para sempre?**",
+   0.3
+  ],
+  [
+   "oferta",
+   "A",
+   "Enquanto você for assinante. E dá para testar trinta dias grátis antes de decidir.",
+   "Enquanto você for assinante. E dá para **testar 30 dias grátis** antes.",
+   0.3
+  ],
+  [
+   "inclui",
+   "A",
+   "Você leva os cálculos, a agenda, os clientes, o financeiro e a AdvogAI, num lugar só.",
+   "Você leva **cálculos, agenda, clientes, financeiro** e a **AdvogAI**, num lugar só.",
+   0.3
+  ],
+  [
+   "prazo",
+   "A",
+   "A oferta vale até trinta e um de dezembro, ou até acabarem as vinte vagas.",
+   "Vale até **31 de dezembro**, ou até acabarem as **20 vagas.**",
+   0.3
+  ],
+  [
+   "prazo",
+   "C",
+   "Eu vou garantir a minha antes que acabe.",
+   "Vou **garantir a minha** antes que acabe.",
+   0.3
+  ],
+  [
+   "fecho",
+   "A",
+   "Link na bio. Cupom FUNDADOR.",
+   "Link na bio. Cupom **FUNDADOR.**",
+   0.3
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "pose": {
+    "C": "phone"
+   },
+   "phone": {
+    "C": true
+   },
+   "face": {
+    "C": "smile",
+    "A": "smirk"
+   },
+   "neon": {
+    "txt": "TURMA DE FUNDADORES",
+    "sub": "SÓ 20 VAGAS",
+    "ate": [
+     2,
+     0
+    ]
+   }
+  },
+  "oferta": {
+   "face": {
+    "C": "smile"
+   },
+   "fala_pose": {
+    "C": "angry"
+   },
+   "tiles": [
+    {
+     "at": [
+      2,
+      2
+     ],
+     "titulo": "SÓ 20 VAGAS",
+     "sub": "turma de fundadores",
+     "icon": "users"
+    },
+    {
+     "at": [
+      2,
+      7
+     ],
+     "titulo": "40% DE DESCONTO",
+     "sub": "enquanto for assinante",
+     "icon": "money"
+    },
+    {
+     "at": [
+      4,
+      6
+     ],
+     "titulo": "30 DIAS GRÁTIS",
+     "sub": "teste antes de decidir",
+     "icon": "calendar"
+    }
+   ],
+   "badge": {
+    "at": [
+     2,
+     7
+    ],
+    "ok": true,
+    "label": "CUPOM FUNDADOR"
+   },
+   "sfx": [
+    [
+     2,
+     8,
+     "kaching",
+     0.6
+    ]
+   ]
+  },
+  "inclui": {
+   "face": {
+    "C": "smile"
+   },
+   "tela": {
+    "imgs": [
+     "telas/calculos.jpg",
+     "telas/agenda_s1.jpg",
+     "telas/crm.jpg",
+     "telas/financeiro.jpg",
+     "telas/dashboard.jpg"
+    ],
+    "de": [
+     5,
+     1
+    ],
+    "ate": [
+     5,
+     13
+    ]
+   }
+  },
+  "prazo": {
+   "face": {
+    "C": "smile"
+   },
+   "tiles": [
+    {
+     "at": [
+      6,
+      3
+     ],
+     "titulo": "ATÉ 31/12",
+     "sub": "ou até acabarem as vagas",
+     "icon": "clock"
+    }
+   ],
+   "fala_pose": {
+    "C": "angry"
+   }
+  },
+  "fecho": {
+   "face": {
+    "C": "smile"
+   },
+   "salve": [
+    8,
+    0
+   ]
+  }
+ }
+}

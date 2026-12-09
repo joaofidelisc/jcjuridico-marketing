@@ -1,0 +1,158 @@
+{
+ "capa": "bpc_negado.pdf",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "BPC negado! A renda da família passou de um quarto do salário mínimo por pessoa.",
+   "BPC **negado!** A renda passou de **1/4 do salário mínimo** por pessoa.",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "Calma, Carlos. Quem mais mora na casa recebe algum benefício?",
+   "Calma, Carlos. Quem mais mora na casa **recebe algum benefício?**",
+   0.3
+  ],
+  [
+   "gancho",
+   "C",
+   "O avô. Ele recebe aposentadoria de um salário mínimo.",
+   "O avô. Ele recebe **aposentadoria de 1 salário mínimo.**",
+   0.3
+  ],
+  [
+   "regra",
+   "A",
+   "Então essa renda pode sair da conta. Pelo parágrafo quatorze do artigo vinte da LOAS, o benefício de até um salário mínimo, recebido por idoso de sessenta e cinco anos ou mais, ou por pessoa com deficiência, não entra no cálculo da renda per capita.",
+   "Pelo **§14 do art. 20 da LOAS**, o benefício de **até 1 salário mínimo** de idoso com 65+ ou pessoa com deficiência **não entra** na renda per capita.",
+   0.3
+  ],
+  [
+   "regra",
+   "C",
+   "Então o avô continua na família, mas a renda dele fica de fora?",
+   "O avô continua na família, mas **a renda dele fica de fora?**",
+   0.3
+  ],
+  [
+   "regra",
+   "A",
+   "Exatamente. E isso muda o resultado.",
+   "**Exatamente.** E isso muda o resultado.",
+   0.2
+  ],
+  [
+   "sistema",
+   "A",
+   "Na análise de BPC do JC Jurídico, você marca quem recebe esse benefício, e o sistema mostra a renda excluída e a renda considerada.",
+   "Na análise de **BPC** do JC Jurídico, você marca quem recebe, e o sistema mostra a **renda excluída** e a **considerada.**",
+   0.3
+  ],
+  [
+   "fecho",
+   "A",
+   "Salva esse vídeo para o próximo caso de BPC.",
+   "**Salva** esse vídeo para o próximo caso de BPC.",
+   0.3
+  ],
+  [
+   "fecho",
+   "C",
+   "Vou revisar aquele indeferimento agora mesmo.",
+   "Vou **revisar aquele indeferimento** agora mesmo.",
+   0.35
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "face": {
+    "C": "worry"
+   },
+   "pose": {
+    "C": "worry"
+   },
+   "fala_pose": {
+    "C": "shrug"
+   },
+   "badge": {
+    "at": [
+     0,
+     1
+    ],
+    "ok": false,
+    "label": "BPC NEGADO"
+   }
+  },
+  "regra": {
+   "face": {
+    "C": "neutral"
+   },
+   "tiles": [
+    {
+     "at": [
+      3,
+      2
+     ],
+     "titulo": "FORA DA CONTA",
+     "sub": "benefício de até 1 salário mínimo",
+     "icon": "calc"
+    },
+    {
+     "at": [
+      4,
+      4
+     ],
+     "titulo": "CONTINUA NA FAMÍLIA",
+     "sub": "só a renda é excluída",
+     "icon": "users"
+    }
+   ],
+   "base": {
+    "at": [
+     3,
+     2
+    ],
+    "texto": "Lei 8.742/1993 (LOAS), art. 20, §§ 3º e 14",
+    "sub": "Renda per capita e exclusão do benefício de até 1 salário mínimo"
+   }
+  },
+  "sistema": {
+   "face": {
+    "C": "smile"
+   },
+   "tiles": [
+    {
+     "at": [
+      6,
+      3
+     ],
+     "titulo": "ANÁLISE DE BPC/LOAS",
+     "sub": "renda excluída e considerada",
+     "icon": "check"
+    }
+   ],
+   "sfx": [
+    [
+     6,
+     12,
+     "kaching",
+     0.5
+    ]
+   ]
+  },
+  "fecho": {
+   "face": {
+    "C": "smile"
+   },
+   "salve": [
+    7,
+    0
+   ],
+   "fala_pose": {
+    "C": "point"
+   }
+  }
+ }
+}

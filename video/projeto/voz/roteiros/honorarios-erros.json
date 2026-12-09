@@ -1,0 +1,173 @@
+{
+ "capa": "honorarios_perdidos.xlsx",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "Ganhei a causa, mas o cliente sumiu e não pagou os honorários.",
+   "Ganhei a causa, mas o cliente **sumiu** e não pagou os honorários.",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "Tinha contrato escrito, Carlos?",
+   "Tinha **contrato escrito**, Carlos?",
+   0.3
+  ],
+  [
+   "gancho",
+   "C",
+   "Foi tudo no WhatsApp.",
+   "Foi tudo **no WhatsApp.**",
+   0.25
+  ],
+  [
+   "contrato",
+   "A",
+   "Primeiro erro. O contrato escrito de honorários é título executivo. Sem ele, a cobrança fica bem mais difícil.",
+   "Primeiro erro. O **contrato escrito** de honorários é **título executivo.**",
+   0.3
+  ],
+  [
+   "sucumbencia",
+   "A",
+   "Segundo: os honorários de sucumbência pertencem ao advogado. Não deixe esse valor passar sem controle.",
+   "Segundo: os honorários de **sucumbência pertencem ao advogado.**",
+   0.3
+  ],
+  [
+   "controle",
+   "A",
+   "Terceiro: honorário que não está anotado, ninguém cobra. Registre cada parcela a receber.",
+   "Terceiro: honorário que **não está anotado**, ninguém cobra.",
+   0.3
+  ],
+  [
+   "controle",
+   "A",
+   "No financeiro do JC Jurídico, você vê o que entrou, o que está para vencer e o que está atrasado.",
+   "No **financeiro** do JC Jurídico, você vê o que **entrou**, o que **vence** e o que está **atrasado.**",
+   0.25
+  ],
+  [
+   "fecho",
+   "A",
+   "Salva e manda pro colega que ainda contrata pelo WhatsApp.",
+   "**Salva** e manda pro colega que ainda **contrata pelo WhatsApp.**",
+   0.3
+  ],
+  [
+   "fecho",
+   "C",
+   "Vou fazer contrato até para o meu irmão.",
+   "Vou fazer contrato **até para o meu irmão.**",
+   0.35
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "face": {
+    "C": "worry",
+    "A": "neutral"
+   },
+   "pose": {
+    "C": "worry"
+   },
+   "fala_pose": {
+    "C": "shrug"
+   },
+   "sweat": "C",
+   "badge": {
+    "at": [
+     0,
+     6
+    ],
+    "ok": false,
+    "label": "NÃO PAGOU"
+   }
+  },
+  "contrato": {
+   "face": {
+    "C": "worry"
+   },
+   "tiles": [
+    {
+     "at": [
+      3,
+      4
+     ],
+     "titulo": "CONTRATO ESCRITO",
+     "sub": "é título executivo",
+     "icon": "doc"
+    }
+   ],
+   "base": {
+    "at": [
+     3,
+     4
+    ],
+    "texto": "Lei 8.906/1994 (Estatuto da OAB), art. 24",
+    "sub": "O contrato escrito de honorários é título executivo"
+   }
+  },
+  "sucumbencia": {
+   "face": {
+    "C": "neutral"
+   },
+   "tiles": [
+    {
+     "at": [
+      4,
+      3
+     ],
+     "titulo": "SUCUMBÊNCIA",
+     "sub": "pertence ao advogado",
+     "icon": "gavel"
+    }
+   ],
+   "base": {
+    "at": [
+     4,
+     3
+    ],
+    "texto": "Estatuto da OAB, art. 23 · CPC, art. 85, § 14",
+    "sub": "Honorários de sucumbência pertencem ao advogado"
+   }
+  },
+  "controle": {
+   "face": {
+    "C": "smile"
+   },
+   "tela": {
+    "imgs": [
+     "telas/financeiro.jpg",
+     "telas/fin_full.jpg"
+    ],
+    "de": [
+     6,
+     2
+    ],
+    "ate": [
+     6,
+     14
+    ]
+   },
+   "fala_pose": {
+    "C": "shrug"
+   }
+  },
+  "fecho": {
+   "face": {
+    "C": "smirk"
+   },
+   "salve": [
+    7,
+    0
+   ],
+   "fala_pose": {
+    "C": "point"
+   }
+  }
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "capa": "honorarios_2027.mp4",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "Dois mil e vinte e sete chegando, e eu não sei quanto de imposto vai ter no meu honorário.",
+   "2027 chegando, e eu não sei **quanto de imposto** vai ter no meu honorário.",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "Então vamos por partes. É a reforma tributária.",
+   "Então vamos por partes. É a **reforma tributária.**",
+   0.3
+  ],
+  [
+   "cbs",
+   "A",
+   "Em dois mil e vinte e sete, a CBS substitui o PIS e a Cofins. E o IBS entra aos poucos no lugar do ISS, até dois mil e trinta e três.",
+   "Em 2027, a **CBS substitui PIS e Cofins.** E o **IBS** entra aos poucos no lugar do **ISS**, até 2033.",
+   0.3
+  ],
+  [
+   "reducao",
+   "A",
+   "A boa notícia: a advocacia tem redução de trinta por cento nas alíquotas do IBS e da CBS.",
+   "A boa notícia: a advocacia tem **redução de 30%** nas alíquotas do IBS e da CBS.",
+   0.3
+  ],
+  [
+   "reducao",
+   "C",
+   "E quem está no Simples Nacional?",
+   "E quem está no **Simples Nacional?**",
+   0.3
+  ],
+  [
+   "reducao",
+   "A",
+   "Continua no Simples, com regras próprias. Vale conversar com o contador sobre o melhor regime.",
+   "Continua no Simples, com **regras próprias.** Vale conversar com o **contador** sobre o melhor regime.",
+   0.3
+  ],
+  [
+   "contrato",
+   "A",
+   "E revise os contratos de honorários: o valor é com ou sem tributo? Isso evita discussão com o cliente.",
+   "E **revise os contratos** de honorários: o valor é **com ou sem tributo?**",
+   0.3
+  ],
+  [
+   "fecho",
+   "A",
+   "Salva e manda pro seu contador. E comenta aqui: você já ajustou seus contratos?",
+   "**Salva** e manda pro seu contador. E comenta: você **já ajustou** seus contratos?",
+   0.3
+  ],
+  [
+   "fecho",
+   "C",
+   "Eu vou ajustar ainda este ano.",
+   "Eu vou ajustar **ainda este ano.**",
+   0.35
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "face": {
+    "C": "worry"
+   },
+   "pose": {
+    "C": "worry"
+   },
+   "fala_pose": {
+    "C": "shrug"
+   },
+   "neon": {
+    "txt": "REFORMA TRIBUTÁRIA",
+    "sub": "O QUE MUDA PARA O ADVOGADO",
+    "ate": [
+     1,
+     0
+    ]
+   }
+  },
+  "cbs": {
+   "face": {
+    "C": "neutral"
+   },
+   "tiles": [
+    {
+     "at": [
+      2,
+      3
+     ],
+     "titulo": "CBS EM 2027",
+     "sub": "substitui PIS e Cofins",
+     "icon": "calendar"
+    },
+    {
+     "at": [
+      2,
+      10
+     ],
+     "titulo": "IBS ATÉ 2033",
+     "sub": "substitui o ISS aos poucos",
+     "icon": "clock"
+    }
+   ],
+   "base": {
+    "at": [
+     2,
+     3
+    ],
+    "texto": "EC 132/2023 · LC 214/2025",
+    "sub": "Transição da CBS e do IBS"
+   }
+  },
+  "reducao": {
+   "face": {
+    "C": "smile"
+   },
+   "tiles": [
+    {
+     "at": [
+      3,
+      6
+     ],
+     "titulo": "REDUÇÃO DE 30%",
+     "sub": "no IBS e na CBS da advocacia",
+     "icon": "money"
+    },
+    {
+     "at": [
+      5,
+      0
+     ],
+     "titulo": "SIMPLES NACIONAL",
+     "sub": "segue com regras próprias",
+     "icon": "check"
+    }
+   ],
+   "base": {
+    "at": [
+     3,
+     6
+    ],
+    "texto": "LC 214/2025, art. 127",
+    "sub": "Redução de 30% para profissões intelectuais regulamentadas"
+   },
+   "sfx": [
+    [
+     3,
+     6,
+     "kaching",
+     0.6
+    ]
+   ]
+  },
+  "contrato": {
+   "face": {
+    "C": "neutral"
+   },
+   "tiles": [
+    {
+     "at": [
+      6,
+      1
+     ],
+     "titulo": "CONTRATO DE HONORÁRIOS",
+     "sub": "com ou sem tributo?",
+     "icon": "doc"
+    }
+   ]
+  },
+  "fecho": {
+   "face": {
+    "C": "smile"
+   },
+   "salve": [
+    7,
+    0
+   ],
+   "fala_pose": {
+    "C": "point"
+   }
+  }
+ }
+}

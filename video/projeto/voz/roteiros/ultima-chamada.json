@@ -1,0 +1,139 @@
+{
+ "capa": "ultimas_vagas.mp4",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "Ana! A oferta de fundador acaba depois de amanhã!",
+   "Ana! A oferta de fundador **acaba depois de amanhã!**",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "Acaba no dia trinta e um, ou antes, se as vinte vagas terminarem.",
+   "Acaba no dia **31**, ou **antes**, se as 20 vagas terminarem.",
+   0.3
+  ],
+  [
+   "oferta",
+   "A",
+   "Recapitulando: cupom FUNDADOR, quarenta por cento de desconto enquanto você for assinante, e trinta dias grátis para testar antes.",
+   "Cupom **FUNDADOR**, **40% de desconto** enquanto for assinante, e **30 dias grátis** para testar.",
+   0.3
+  ],
+  [
+   "oferta",
+   "C",
+   "E o que vem no sistema?",
+   "E o que vem no sistema?",
+   0.3
+  ],
+  [
+   "oferta",
+   "A",
+   "Dezoito cálculos, agenda, clientes, financeiro, modelos de petição e a AdvogAI.",
+   "**18 cálculos**, agenda, clientes, financeiro, **modelos** e a **AdvogAI.**",
+   0.25
+  ],
+  [
+   "fecho",
+   "A",
+   "O link está na bio. Depois do dia trinta e um, o preço volta ao normal.",
+   "O link está na bio. Depois do dia 31, **o preço volta ao normal.**",
+   0.3
+  ],
+  [
+   "fecho",
+   "C",
+   "Corre, que eu já garanti a minha.",
+   "Corre, que eu **já garanti a minha.**",
+   0.35
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "face": {
+    "C": "worry",
+    "A": "smile"
+   },
+   "pose": {
+    "C": "phone"
+   },
+   "phone": {
+    "C": true
+   },
+   "fala_pose": {
+    "C": "angry"
+   },
+   "neon": {
+    "txt": "ÚLTIMA CHAMADA",
+    "sub": "TURMA DE FUNDADORES",
+    "ate": [
+     1,
+     0
+    ]
+   },
+   "sweat": "C"
+  },
+  "oferta": {
+   "face": {
+    "C": "smile"
+   },
+   "tiles": [
+    {
+     "at": [
+      2,
+      0
+     ],
+     "titulo": "CUPOM FUNDADOR",
+     "sub": "40% enquanto for assinante",
+     "icon": "money"
+    },
+    {
+     "at": [
+      2,
+      10
+     ],
+     "titulo": "30 DIAS GRÁTIS",
+     "sub": "teste antes de assinar",
+     "icon": "calendar"
+    }
+   ],
+   "tela": {
+    "imgs": [
+     "telas/calculos.jpg",
+     "telas/agenda_s1.jpg",
+     "telas/crm.jpg",
+     "telas/financeiro.jpg",
+     "telas/biblioteca.jpg"
+    ],
+    "de": [
+     4,
+     0
+    ],
+    "ate": [
+     4,
+     10
+    ]
+   },
+   "sfx": [
+    [
+     2,
+     3,
+     "kaching",
+     0.6
+    ]
+   ]
+  },
+  "fecho": {
+   "face": {
+    "C": "smile"
+   },
+   "salve": [
+    5,
+    0
+   ]
+  }
+ }
+}

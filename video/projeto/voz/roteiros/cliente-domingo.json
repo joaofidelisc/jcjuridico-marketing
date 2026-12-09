@@ -1,0 +1,166 @@
+{
+ "capa": "domingo_21h.mp4",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "Domingo, nove da noite, e o cliente pergunta: doutor, quanto eu tenho pra receber de hora extra?",
+   "Domingo, **21h**, e o cliente pergunta: doutor, **quanto eu tenho pra receber** de hora extra?",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "E você vai abrir a planilha agora?",
+   "E você vai **abrir a planilha** agora?",
+   0.3
+  ],
+  [
+   "gancho",
+   "C",
+   "Eu ia responder segunda. Ou terça.",
+   "Eu ia responder segunda. **Ou terça.**",
+   0.25
+  ],
+  [
+   "solucao",
+   "A",
+   "No JC Jurídico, você informa a jornada, o salário e o período,",
+   "No **JC Jurídico**, você informa a jornada, o salário e o período,",
+   0.3
+  ],
+  [
+   "solucao",
+   "A",
+   "e o cálculo de horas extras sai com os reflexos, mês a mês.",
+   "e o cálculo de **horas extras** sai com os **reflexos**, mês a mês.",
+   0.1
+  ],
+  [
+   "solucao",
+   "C",
+   "Com reflexo em férias, décimo terceiro e FGTS?",
+   "Com reflexo em **férias, 13º e FGTS?**",
+   0.3
+  ],
+  [
+   "solucao",
+   "A",
+   "Tudo detalhado no relatório.",
+   "Tudo **detalhado** no relatório.",
+   0.2
+  ],
+  [
+   "resposta",
+   "A",
+   "Aí você manda uma estimativa em PDF, com a marca do escritório, e o cliente entende o valor antes da primeira reunião.",
+   "Aí você manda uma **estimativa em PDF**, com a marca do escritório, e o cliente **entende o valor** antes da reunião.",
+   0.3
+  ],
+  [
+   "resposta",
+   "C",
+   "Cliente que entende o valor fecha o contrato mais rápido.",
+   "Cliente que entende o valor **fecha o contrato mais rápido.**",
+   0.3
+  ],
+  [
+   "fecho",
+   "A",
+   "Teste grátis por trinta dias. O link está na bio.",
+   "**Teste grátis por 30 dias.** O link está na bio.",
+   0.3
+  ],
+  [
+   "fecho",
+   "C",
+   "E domingo à noite, eu vou ver série.",
+   "E domingo à noite, eu vou **ver série.**",
+   0.35
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "relogio": "DOM 21:00",
+   "pose": {
+    "C": "phone"
+   },
+   "phone": {
+    "C": true
+   },
+   "face": {
+    "C": "worry",
+    "A": "smirk"
+   },
+   "sweat": "C",
+   "sfx": [
+    [
+     0,
+     0,
+     "msg",
+     0.7
+    ]
+   ]
+  },
+  "solucao": {
+   "pose": {
+    "C": "worry"
+   },
+   "face": {
+    "C": "neutral"
+   },
+   "tela": {
+    "imgs": [
+     "telas/form-horas-extras.jpg",
+     "telas/he_top.jpg",
+     "telas/he_full.jpg"
+    ],
+    "de": [
+     3,
+     1
+    ],
+    "ate": [
+     4,
+     5
+    ]
+   },
+   "fala_pose": {
+    "C": "shrug"
+   }
+  },
+  "resposta": {
+   "face": {
+    "C": "smile"
+   },
+   "tiles": [
+    {
+     "at": [
+      7,
+      3
+     ],
+     "titulo": "ESTIMATIVA EM PDF",
+     "sub": "com a marca do escritório",
+     "icon": "doc"
+    },
+    {
+     "at": [
+      8,
+      4
+     ],
+     "titulo": "CONTRATO FECHADO",
+     "sub": "cliente que entende, decide",
+     "icon": "check"
+    }
+   ]
+  },
+  "fecho": {
+   "face": {
+    "C": "smirk"
+   },
+   "salve": [
+    9,
+    0
+   ]
+  }
+ }
+}

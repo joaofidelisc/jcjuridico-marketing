@@ -1,0 +1,133 @@
+{
+ "capa": "prazo_no_postit.jpg",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "Ana, cadê o post-it amarelo? O do prazo da contestação!",
+   "Ana, cadê o **post-it amarelo?** O do **prazo da contestação!**",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "Aquele que estava colado no monitor? Caiu atrás da mesa ontem.",
+   "Aquele colado no monitor? **Caiu atrás da mesa** ontem.",
+   0.3
+  ],
+  [
+   "gancho",
+   "C",
+   "Eu tô perdido.",
+   "Eu tô **perdido.**",
+   0.25
+  ],
+  [
+   "agenda",
+   "A",
+   "Por isso eu coloco tudo na agenda do JC Jurídico: prazos, audiências, consultas e compromissos, num calendário só.",
+   "Por isso eu coloco tudo na **agenda do JC Jurídico**: prazos, audiências e consultas, num **calendário só.**",
+   0.3
+  ],
+  [
+   "agenda",
+   "A",
+   "E cada compromisso fica ligado ao cliente.",
+   "E cada compromisso fica **ligado ao cliente.**",
+   0.2
+  ],
+  [
+   "agenda",
+   "C",
+   "E a equipe toda vê a mesma agenda?",
+   "E a **equipe toda** vê a mesma agenda?",
+   0.3
+  ],
+  [
+   "agenda",
+   "A",
+   "Vê. Cada um com o seu acesso.",
+   "Vê. Cada um com o **seu acesso.**",
+   0.2
+  ],
+  [
+   "fecho",
+   "A",
+   "Teste grátis por trinta dias. E até o fim do ano, tem o cupom FUNDADOR.",
+   "**Teste grátis por 30 dias.** E até o fim do ano, tem o **cupom FUNDADOR.**",
+   0.3
+  ],
+  [
+   "fecho",
+   "C",
+   "Adeus, post-it.",
+   "**Adeus, post-it.**",
+   0.35
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "face": {
+    "C": "worry",
+    "A": "smirk"
+   },
+   "pose": {
+    "C": "worry"
+   },
+   "fala_pose": {
+    "C": "angry"
+   },
+   "sweat": "C",
+   "badge": {
+    "at": [
+     0,
+     6
+    ],
+    "ok": false,
+    "label": "PRAZO SUMIU"
+   },
+   "sfx": [
+    [
+     2,
+     1,
+     "gulp",
+     0.5
+    ]
+   ]
+  },
+  "agenda": {
+   "face": {
+    "C": "neutral"
+   },
+   "tela": {
+    "imgs": [
+     "telas/agenda_s1.jpg",
+     "telas/crm.jpg"
+    ],
+    "de": [
+     3,
+     5
+    ],
+    "ate": [
+     4,
+     4
+    ]
+   },
+   "fala_pose": {
+    "C": "shrug"
+   }
+  },
+  "fecho": {
+   "face": {
+    "C": "smile"
+   },
+   "salve": [
+    7,
+    0
+   ],
+   "fala_pose": {
+    "C": "point"
+   }
+  }
+ }
+}

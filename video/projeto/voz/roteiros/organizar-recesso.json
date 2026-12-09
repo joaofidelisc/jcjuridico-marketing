@@ -1,0 +1,123 @@
+{
+ "capa": "recesso_produtivo.mp4",
+ "falas": [
+  [
+   "gancho",
+   "C",
+   "Primeira semana de recesso, e eu já não aguento mais ver série.",
+   "Primeira semana de recesso, e eu **já não aguento** mais ver série.",
+   0
+  ],
+  [
+   "gancho",
+   "A",
+   "Então usa uma tarde para deixar o escritório pronto para janeiro.",
+   "Então usa **uma tarde** para deixar o escritório **pronto para janeiro.**",
+   0.3
+  ],
+  [
+   "passos",
+   "A",
+   "Primeiro, cadastre os clientes e os processos.",
+   "Primeiro, **cadastre os clientes** e os processos.",
+   0.3
+  ],
+  [
+   "passos",
+   "A",
+   "Depois, lance na agenda os prazos que voltam a correr em vinte e um de janeiro.",
+   "Depois, lance na **agenda os prazos** que voltam em **21 de janeiro.**",
+   0.25
+  ],
+  [
+   "passos",
+   "A",
+   "Por fim, organize no financeiro os honorários a receber.",
+   "Por fim, organize no **financeiro** os honorários a receber.",
+   0.25
+  ],
+  [
+   "passos",
+   "C",
+   "E os modelos de petição?",
+   "E os **modelos de petição?**",
+   0.3
+  ],
+  [
+   "passos",
+   "A",
+   "Estão na biblioteca de modelos, prontos para adaptar.",
+   "Estão na **biblioteca de modelos**, prontos para adaptar.",
+   0.2
+  ],
+  [
+   "fecho",
+   "A",
+   "Uma tarde agora, e janeiro começa sem correria.",
+   "**Uma tarde** agora, e janeiro começa **sem correria.**",
+   0.3
+  ],
+  [
+   "fecho",
+   "C",
+   "Vou começar pelo teste grátis. Link na bio, né?",
+   "Vou começar pelo **teste grátis.** Link na bio, né?",
+   0.35
+  ]
+ ],
+ "cenas": {
+  "gancho": {
+   "face": {
+    "C": "worry",
+    "A": "smile"
+   },
+   "pose": {
+    "C": "phone"
+   },
+   "phone": {
+    "C": true
+   },
+   "neon": {
+    "txt": "RECESSO PRODUTIVO",
+    "sub": "UMA TARDE, ESCRITÓRIO PRONTO",
+    "ate": [
+     1,
+     0
+    ]
+   }
+  },
+  "passos": {
+   "face": {
+    "C": "neutral"
+   },
+   "tela": {
+    "imgs": [
+     "telas/crm.jpg",
+     "telas/agenda_s1.jpg",
+     "telas/financeiro.jpg",
+     "telas/biblioteca.jpg"
+    ],
+    "de": [
+     2,
+     1
+    ],
+    "ate": [
+     6,
+     3
+    ]
+   }
+  },
+  "fecho": {
+   "face": {
+    "C": "smile"
+   },
+   "salve": [
+    7,
+    0
+   ],
+   "fala_pose": {
+    "C": "point"
+   }
+  }
+ }
+}

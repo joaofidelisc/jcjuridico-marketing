@@ -1847,6 +1847,161 @@
         "v30/recesso-forense_story.jpg"
       ],
       "ativo": true
+    },
+    {
+      "id": "2026-12-12-recesso-checklist",
+      "quando": "2026-12-12T10:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "v31/recesso_check.jpg"
+      ],
+      "legenda": "O recesso forense começa em 20 de dezembro. Os prazos processuais ficam suspensos até 20 de janeiro (CPC, art. 220), mas o escritório não para.\n\nAntes de sair, vale revisar:\n• os prazos em curso e quanto falta de cada um;\n• quem atende as urgências no período;\n• o aviso aos clientes sobre o funcionamento;\n• os honorários a receber.\n\nNo JC Jurídico, prazos, clientes e financeiro ficam no mesmo sistema, o que facilita essa revisão.\n\nSalve e compartilhe com a equipe.\n\n#advocacia #advogado #recessoforense #prazos #cpc #gestaojuridica",
+      "ativo": true
+    },
+    {
+      "id": "2026-12-12-recesso-checklist-story",
+      "quando": "2026-12-12T10:02:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v31/2026-12-12-recesso-checklist_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "2026-12-15-fundadores",
+      "quando": "2026-12-15T18:00:00-03:00",
+      "tipo": "carrossel",
+      "midia": [
+        "v31/fund_01.jpg",
+        "v31/fund_02.jpg",
+        "v31/fund_03.jpg",
+        "v31/fund_04.jpg"
+      ],
+      "legenda": "Turma de fundadores do JC Jurídico: 20 vagas, até 31 de dezembro.\n\nCupom FUNDADOR: 40% de desconto enquanto a assinatura estiver ativa, para os 20 primeiros escritórios que assinarem até 31/12. Os 30 dias de teste grátis continuam valendo.\n\nCom o cupom, por mês:\n• Básico: de R$ 119 por R$ 71,40\n• Profissional: de R$ 179 por R$ 107,40\n• Avançado: de R$ 289 por R$ 173,40\n\nCálculos, agenda, clientes, financeiro, modelos e a AdvogAI em um só sistema.\n\nCrie sua conta pelo link na bio, teste e assine com o cupom FUNDADOR.\n\n#advocacia #advogado #legaltech #gestaojuridica #escritoriodeadvocacia",
+      "ativo": true
+    },
+    {
+      "id": "2026-12-15-fundadores-story",
+      "quando": "2026-12-15T18:02:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v31/2026-12-15-fundadores_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "2026-12-17-calculos",
+      "quando": "2026-12-17T18:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "v31/calculos18.jpg"
+      ],
+      "legenda": "São 18 cálculos no JC Jurídico, em seis áreas do direito: previdenciário, trabalhista, cível, tributário, bancário e penal.\n\nCada um gera um relatório em PDF com a marca do seu escritório, pronto para o cliente ou para instruir o processo.\n\nQual cálculo mais toma tempo na sua semana? Conte nos comentários.\n\nCupom FUNDADOR: 40% de desconto enquanto a assinatura estiver ativa, para os 20 primeiros escritórios que assinarem até 31/12. Os 30 dias de teste grátis continuam valendo.\n\n#advocacia #advogado #calculosjuridicos #direitoprevidenciario #direitotrabalhista #legaltech",
+      "ativo": true
+    },
+    {
+      "id": "2026-12-17-calculos-story",
+      "quando": "2026-12-17T18:02:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v31/2026-12-17-calculos_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "2026-12-19-recesso-comeca",
+      "quando": "2026-12-19T10:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "v31/recesso_20.jpg"
+      ],
+      "legenda": "Amanhã começa o recesso forense.\n\n• De 20/12 a 20/01, o curso dos prazos processuais fica suspenso (CPC, art. 220; CLT, art. 775-A; CPP, art. 798-A).\n• Não há audiências nem sessões de julgamento.\n• No penal, seguem os processos com réu preso, os da Lei Maria da Penha e as medidas urgentes.\n• Os prazos voltam a correr em 21/01, pelo tempo que faltava (CPC, art. 221).\n\nConfira também as portarias do seu tribunal.\n\nBom descanso!\n\n#advocacia #advogado #recessoforense #prazos #cpc",
+      "ativo": true
+    },
+    {
+      "id": "2026-12-19-recesso-comeca-story",
+      "quando": "2026-12-19T10:02:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v31/2026-12-19-recesso-comeca_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "2026-12-22-fundadores-lembrete",
+      "quando": "2026-12-22T18:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "v31/fund_lembrete.jpg"
+      ],
+      "legenda": "Faltam 9 dias para o fim da turma de fundadores.\n\nCupom FUNDADOR: 40% de desconto enquanto a assinatura estiver ativa, para os 20 primeiros escritórios que assinarem até 31/12. Os 30 dias de teste grátis continuam valendo.\n\nUse o recesso para testar com calma: cálculos, agenda, clientes, financeiro, modelos e a AdvogAI.\n\nLink na bio.\n\n#advocacia #advogado #legaltech #gestaojuridica #escritoriodeadvocacia",
+      "ativo": true
+    },
+    {
+      "id": "2026-12-22-fundadores-lembrete-story",
+      "quando": "2026-12-22T18:02:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v31/2026-12-22-fundadores-lembrete_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "2026-12-24-natal",
+      "quando": "2026-12-24T10:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "v31/natal.jpg"
+      ],
+      "legenda": "A equipe do JC Jurídico deseja a você e à sua família um Feliz Natal, com descanso, saúde e boas conquistas.\n\n#feliznatal #advocacia #advogado",
+      "ativo": true
+    },
+    {
+      "id": "2026-12-24-natal-story",
+      "quando": "2026-12-24T10:02:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v31/2026-12-24-natal_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "2026-12-30-prazos-janeiro",
+      "quando": "2026-12-30T18:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "v31/prazos_21.jpg"
+      ],
+      "legenda": "Em 21 de janeiro, os prazos voltam a correr pelo tempo que faltava quando o recesso começou (CPC, art. 221).\n\nDica: lance agora na agenda o novo vencimento de cada prazo em curso. No JC Jurídico, prazos, audiências e consultas ficam no mesmo calendário, ligados a cada cliente.\n\nÚltimo dia do cupom FUNDADOR: amanhã, 31/12.\n\n#advocacia #advogado #prazos #cpc #recessoforense #gestaojuridica",
+      "ativo": true
+    },
+    {
+      "id": "2026-12-30-prazos-janeiro-story",
+      "quando": "2026-12-30T18:02:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v31/2026-12-30-prazos-janeiro_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "2026-12-31-ano-novo",
+      "quando": "2026-12-31T10:00:00-03:00",
+      "tipo": "imagem",
+      "midia": [
+        "v31/ano_novo.jpg"
+      ],
+      "legenda": "Obrigado por acompanhar o JC Jurídico em 2026. Que 2027 seja de organização e crescimento para o seu escritório.\n\nHoje é o último dia do cupom FUNDADOR (40% enquanto a assinatura estiver ativa). Link na bio.\n\n#felizanonovo #advocacia #advogado",
+      "ativo": true
+    },
+    {
+      "id": "2026-12-31-ano-novo-story",
+      "quando": "2026-12-31T10:02:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v31/2026-12-31-ano-novo_story.jpg"
+      ],
+      "ativo": true
     }
   ]
 }

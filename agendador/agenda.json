@@ -2028,6 +2028,26 @@
       "ativo": true
     },
     {
+      "id": "2026-12-19-zap-whatsapp",
+      "quando": "2026-12-19T17:00:00-03:00",
+      "tipo": "reels",
+      "midia": [
+        "v30/zap-whatsapp.mp4"
+      ],
+      "legenda": "E se o seu escritório respondesse pelo WhatsApp?\n\nEstamos testando o JC Jurídico no WhatsApp: você pergunta por texto ou por áudio, e o sistema responde com a sua agenda e o seu faturamento, e ainda agenda compromissos para você.\n\nA ferramenta está em testes e será liberada aos poucos, primeiro para alguns escritórios. Assinantes do JC Jurídico terão acesso antecipado.\n\nGaranta sua vaga: crie sua conta pelo link na bio. Até 31/12, o cupom FUNDADOR dá 40% de desconto enquanto a assinatura estiver ativa.\n\nDados fictícios, usados apenas para demonstração.\n\n#advocacia #advogado #legaltech #inteligenciaartificial #whatsapp #gestaojuridica #escritoriodeadvocacia",
+      "capa_ms": 2200,
+      "ativo": true
+    },
+    {
+      "id": "2026-12-19-zap-whatsapp-story",
+      "quando": "2026-12-19T17:05:00-03:00",
+      "tipo": "story",
+      "midia": [
+        "v30/zap-whatsapp_story.jpg"
+      ],
+      "ativo": true
+    },
+    {
       "id": "2026-12-21-organizar-recesso",
       "quando": "2026-12-21T10:00:00-03:00",
       "tipo": "reels",

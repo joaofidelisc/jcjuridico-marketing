@@ -13,6 +13,7 @@ import {PensaoDezoito, PENSAO_TOTAL} from './pensao/Pensao';
 import {VooAtrasado, VOO_TOTAL} from './voo/Voo';
 import {Esquete, Esq} from './esquete/Esquete';
 import {Fundadores, FUNDADORES_TOTAL} from './fundadores/Fundadores';
+import {ZapJC, ZAP_TOTAL} from './zap/Zap';
 import {ESQUETES} from './esquete';
 
 const V = {width: 1080, height: 1920, fps: 30};
@@ -40,6 +41,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PensaoDezoito" component={PensaoDezoito} durationInFrames={PENSAO_TOTAL} {...V} />
     <Composition id="VooAtrasado" component={VooAtrasado} durationInFrames={VOO_TOTAL} {...V} />
     <Composition id="FundadoresLancamento" component={Fundadores} durationInFrames={FUNDADORES_TOTAL} {...V} />
+    <Composition id="ZapJC" component={ZapJC} durationInFrames={ZAP_TOTAL} {...V} />
     {Object.entries(ESQUETES).map(([id, d]) => (
       <Composition key={id} id={`Esq-${id}`} component={Esquete} durationInFrames={(d as unknown as Esq).total} {...V} defaultProps={{d: d as unknown as Esq}} />
     ))}
